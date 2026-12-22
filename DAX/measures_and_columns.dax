@@ -1,1 +1,193 @@
+===== CALENDAR (new table) =====
+Calendar =
+ADDCOLUMNS (
+    CALENDAR ( DATE ( 2026, 6, 1 ), DATE ( 2026, 12, 31 ) ),
+    "Month", FORMAT ( [Date], "mmm yy" ),
+    "Month Sort", YEAR ( [Date] ) * 100 + MONTH ( [Date] )
+)
 
+// ===== CALCULATED COLUMNS (Inventory) =====
+Revenue 90d = Inventory[Sales 90 Days] * Inventory[Price]
+
+Product Label =
+Inventory[Product Title]
+    & IF ( Inventory[Variant] = "Default", "", " - " & Inventory[Variant] )
+
+Stock Status =
+SWITCH (
+    TRUE (),
+    Inventory[Stock Qty] <= 0, "Out",
+    Inventory[Stock Qty] <= Inventory[Reorder Level], "Low",
+    Inventory[Stock Qty] > Inventory[Reorder Level] * 3, "Overstocked",
+    "OK"
+)
+
+Status Sort =
+SWITCH (
+    TRUE (),
+    Inventory[Stock Qty] <= 0, 1,
+    Inventory[Stock Qty] <= Inventory[Reorder Level], 2,
+    Inventory[Stock Qty] > Inventory[Reorder Level] * 3, 4,
+    3
+)
+
+Days of Cover =
+IF (
+    Inventory[Sales 90 Days] = 0, 999,
+    DIVIDE ( Inventory[Stock Qty], Inventory[Sales 90 Days] / 90 )
+)
+
+Suggested Order Qty =
+IF (
+    Inventory[Status] <> "Active", 0,
+    MAX (
+        0,
+        ROUNDUP (
+            DIVIDE ( Inventory[Sales 90 Days], 90 )
+                * ( Inventory[Lead Time Days] + 30 ) - Inventory[Stock Qty],
+            0
+        )
+    )
+)
+
+Restock Priority =
+SWITCH (
+    TRUE (),
+    Inventory[Status] <> "Active", "None",
+    Inventory[Stock Qty] <= 0, "Critical",
+    Inventory[Days of Cover] < Inventory[Lead Time Days], "Urgent",
+    Inventory[Stock Qty] <= Inventory[Reorder Level], "Soon",
+    "OK"
+)
+
+Alert Type =
+VAR P90 = PERCENTILE.INC ( Inventory[Sales 90 Days], 0.9 )
+RETURN
+    SWITCH (
+        TRUE (),
+        Inventory[Status] <> "Active", "None",
+        Inventory[Stock Qty] = 0, "Out of Stock",
+        Inventory[Stock Qty] <= Inventory[Reorder Level]
+            && Inventory[Sales 90 Days] >= P90, "Best Seller at Risk",
+        Inventory[Stock Qty] <= Inventory[Reorder Level], "Low Stock",
+        "None"
+    )
+
+Alert Priority =
+SWITCH ( Inventory[Alert Type],
+    "Out of Stock", 1, "Best Seller at Risk", 2, "Low Stock", 3, 9 )
+
+Alert Color =
+SWITCH ( Inventory[Alert Type],
+    "Out of Stock", "#D64545",
+    "Best Seller at Risk", "#FF8C42",
+    "Low Stock", "#F2B705",
+    "#2E9E6B" )
+
+Alert Message =
+SWITCH (
+    Inventory[Alert Type],
+    "Out of Stock",
+        "OUT OF STOCK: " & Inventory[Product Label] & " - 0 left, sold "
+            & Inventory[Sales 90 Days] & " in 90 days. Order "
+            & Inventory[Suggested Order Qty] & " units from "
+            & Inventory[Supplier] & " now.",
+    "Best Seller at Risk",
+        "BEST SELLER: " & Inventory[Product Label] & " - "
+            & Inventory[Sales 90 Days] & " sold, only "
+            & Inventory[Stock Qty] & " left. Order "
+            & Inventory[Suggested Order Qty] & " units.",
+    "Low Stock",
+        "LOW STOCK: " & Inventory[Product Label] & " - "
+            & Inventory[Stock Qty] & " left (reorder level "
+            & Inventory[Reorder Level] & "). Order "
+            & Inventory[Suggested Order Qty] & " units.",
+    BLANK ()
+)
+
+// ===== MEASURES =====
+Total Sales = SUM ( Inventory[Revenue 90d] )
+Units Sold 90d = SUM ( Inventory[Sales 90 Days] )
+Stock Units = SUM ( Inventory[Stock Qty] )
+Total Stock Value = SUMX ( Inventory, Inventory[Stock Qty] * Inventory[Cost] )
+
+Gross Profit =
+SUMX ( Inventory, Inventory[Sales 90 Days] * ( Inventory[Price] - Inventory[Cost] ) )
+
+Gross Margin % = DIVIDE ( [Gross Profit], [Total Sales] )
+
+Items Out of Stock =
+CALCULATE ( COUNTROWS ( Inventory ),
+    Inventory[Stock Status] = "Out", Inventory[Status] = "Active" )
+
+Items Low in Stock =
+CALCULATE ( COUNTROWS ( Inventory ),
+    Inventory[Stock Status] = "Low", Inventory[Status] = "Active" )
+
+Low Stock Alerts =
+CALCULATE ( COUNTROWS ( Inventory ), Inventory[Alert Type] = "Low Stock" )
+
+Best Sellers at Risk =
+CALCULATE ( COUNTROWS ( Inventory ), Inventory[Alert Type] = "Best Seller at Risk" )
+
+Dead Stock Value =
+SUMX (
+    FILTER ( Inventory, Inventory[Sales 90 Days] <= 5 && Inventory[Stock Qty] > 0 ),
+    Inventory[Stock Qty] * Inventory[Cost]
+)
+
+Overstock Value =
+CALCULATE ( [Total Stock Value], Inventory[Stock Status] = "Overstocked" )
+
+Urgent Restocks =
+CALCULATE ( COUNTROWS ( Inventory ),
+    Inventory[Status] = "Active",
+    Inventory[Days of Cover] < Inventory[Lead Time Days] )
+
+Order Cost Needed =
+SUMX ( Inventory, Inventory[Suggested Order Qty] * Inventory[Cost] )
+
+Avg Days of Cover =
+AVERAGEX ( FILTER ( Inventory, Inventory[Days of Cover] < 999 ),
+    Inventory[Days of Cover] )
+
+Weekly Revenue at Risk =
+SUMX (
+    FILTER ( Inventory,
+        Inventory[Status] = "Active"
+            && Inventory[Stock Qty] <= Inventory[Reorder Level] ),
+    Inventory[Sales 90 Days] / 90 * 7 * Inventory[Price]
+)
+
+Alert Summary =
+[Items Out of Stock] & " out of stock  |  "
+    & [Low Stock Alerts] & " low  |  "
+    & [Best Sellers at Risk] & " best sellers at risk"
+
+Stock Status Color =
+SWITCH ( SELECTEDVALUE ( Inventory[Stock Status] ),
+    "Out", "#D64545", "Low", "#F2B705",
+    "Overstocked", "#4A90D9", "#2E9E6B" )
+
+Cumulative Revenue % =
+VAR CurrentRev = [Total Sales]
+VAR AllRev = CALCULATE ( [Total Sales], ALLSELECTED ( Inventory ) )
+VAR Cum =
+    SUMX ( FILTER ( ALLSELECTED ( Inventory[SKU] ), [Total Sales] >= CurrentRev ),
+        [Total Sales] )
+RETURN DIVIDE ( Cum, AllRev )
+
+ABC Class =
+SWITCH ( TRUE (),
+    [Cumulative Revenue %] <= 0.8, "A",
+    [Cumulative Revenue %] <= 0.95, "B",
+    "C" )
+
+Monthly Sales = SUM ( Sales_Log[Revenue] )
+Stock Out Units = SUM ( Sales_Log[Units Sold] )
+Stock In Units = SUM ( Stock_In_Log[Units Received] )
+Net Stock Movement = [Stock In Units] - [Stock Out Units]
+
+Sales MoM % =
+VAR Prev = CALCULATE ( [Monthly Sales], DATEADD ( 'Calendar'[Date], -1, MONTH ) )
+RETURN DIVIDE ( [Monthly Sales] - Prev, Prev )
