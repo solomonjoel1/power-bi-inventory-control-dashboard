@@ -1,0 +1,211 @@
+Product ID,Product Title,Variant,SKU,Category,Price,Cost,Stock Qty,Reorder Level,Sales 90 Days,Supplier,Lead Time Days,Last Restock Date,Status
+1001,Classic T-Shirt,Default,APP-1001-01,Apparel,59.99,23.49,13,18,150,Lagos Prime Supplies,7,2026-10-22,Active
+1002,Premium T-Shirt,S,APP-1002-01,Apparel,40.99,20.1,25,5,29,Lagos Prime Supplies,7,2026-11-25,Active
+1002,Premium T-Shirt,M,APP-1002-02,Apparel,40.99,20.1,23,5,8,Lagos Prime Supplies,7,2026-10-06,Active
+1003,Classic Hoodie,S,APP-1003-01,Apparel,48.99,24.61,23,6,21,Istanbul Textile Group,18,2026-10-01,Active
+1003,Classic Hoodie,M,APP-1003-02,Apparel,48.99,24.61,24,7,24,Istanbul Textile Group,18,2026-10-24,Active
+1004,Premium Hoodie,S,APP-1004-01,Apparel,53.99,32.37,81,5,4,Lagos Prime Supplies,7,2026-08-27,Active
+1004,Premium Hoodie,M,APP-1004-02,Apparel,53.99,32.37,181,5,0,Lagos Prime Supplies,7,2026-11-18,Active
+1005,Classic Joggers,Default,APP-1005-01,Apparel,24.99,15.29,27,5,32,Lagos Prime Supplies,7,2026-09-15,Active
+1006,Premium Joggers,S,APP-1006-01,Apparel,42.99,20.7,12,17,41,Guangzhou Source Co,25,2026-09-25,Active
+1006,Premium Joggers,M,APP-1006-02,Apparel,42.99,20.7,106,38,91,Guangzhou Source Co,25,2026-12-02,Active
+1007,Classic Cap,S,APP-1007-01,Apparel,22.99,14.29,21,5,13,Lagos Prime Supplies,7,2026-10-01,Active
+1007,Classic Cap,M,APP-1007-02,Apparel,22.99,14.29,30,5,21,Lagos Prime Supplies,7,2026-08-28,Active
+1008,Premium Cap,S,APP-1008-01,Apparel,31.99,12.1,47,8,18,Guangzhou Source Co,25,2026-12-03,Active
+1008,Premium Cap,M,APP-1008-02,Apparel,31.99,12.1,27,8,20,Guangzhou Source Co,25,2026-11-08,Active
+1009,Classic Jacket,Default,APP-1009-01,Apparel,20.99,10.72,17,5,12,Istanbul Textile Group,18,2026-10-14,Active
+1010,Premium Jacket,S,APP-1010-01,Apparel,50.99,30.94,120,5,0,Istanbul Textile Group,18,2026-10-08,Archived
+1010,Premium Jacket,M,APP-1010-02,Apparel,50.99,30.94,60,5,0,Istanbul Textile Group,18,2026-11-06,Active
+1011,Classic Polo Shirt,S,APP-1011-01,Apparel,55.99,32.78,16,11,91,Lagos Prime Supplies,7,2026-11-12,Active
+1011,Classic Polo Shirt,M,APP-1011-02,Apparel,55.99,32.78,17,10,89,Lagos Prime Supplies,7,2026-12-02,Active
+1012,Premium Polo Shirt,S,APP-1012-01,Apparel,13.99,6.9,32,10,25,Guangzhou Source Co,25,2026-09-24,Active
+1012,Premium Polo Shirt,M,APP-1012-02,Apparel,13.99,6.9,45,9,21,Guangzhou Source Co,25,2026-11-08,Active
+1013,Everyday Sneakers,Default,FTW-1013-01,Footwear,73.99,26.78,35,9,22,Guangzhou Source Co,25,2026-11-13,Active
+1014,Sport Sneakers,Size 40,FTW-1014-01,Footwear,81.99,36.42,14,15,50,Istanbul Textile Group,18,2026-12-08,Active
+1014,Sport Sneakers,Size 42,FTW-1014-02,Footwear,81.99,36.42,86,32,108,Istanbul Textile Group,18,2026-11-06,Active
+1015,Everyday Slides,Size 40,FTW-1015-01,Footwear,35.99,16.36,112,74,177,Guangzhou Source Co,25,2026-08-28,Active
+1015,Everyday Slides,Size 42,FTW-1015-02,Footwear,35.99,16.36,0,98,234,Guangzhou Source Co,25,2026-11-06,Active
+1016,Sport Slides,Size 40,FTW-1016-01,Footwear,34.99,13.37,48,32,77,Guangzhou Source Co,25,2026-09-13,Active
+1016,Sport Slides,Size 42,FTW-1016-02,Footwear,34.99,13.37,141,48,115,Guangzhou Source Co,25,2026-12-03,Active
+1017,Everyday Loafers,Default,FTW-1017-01,Footwear,32.99,15.74,23,5,16,Istanbul Textile Group,18,2026-11-19,Active
+1018,Sport Loafers,Size 40,FTW-1018-01,Footwear,87.99,45.36,26,5,8,Istanbul Textile Group,18,2026-09-26,Active
+1018,Sport Loafers,Size 42,FTW-1018-02,Footwear,87.99,45.36,16,5,9,Istanbul Textile Group,18,2026-08-16,Active
+1019,Everyday Sandals,Size 40,FTW-1019-01,Footwear,54.99,30.5,63,48,116,Guangzhou Source Co,25,2026-08-21,Active
+1019,Everyday Sandals,Size 42,FTW-1019-02,Footwear,54.99,30.5,35,20,49,Guangzhou Source Co,25,2026-08-31,Active
+1020,Sport Sandals,Size 40,FTW-1020-01,Footwear,103.99,61.42,17,22,52,Guangzhou Source Co,25,2026-08-22,Active
+1020,Sport Sandals,Size 42,FTW-1020-02,Footwear,103.99,61.42,69,25,59,Guangzhou Source Co,25,2026-08-30,Active
+1021,Everyday Running Shoes,Default,FTW-1021-01,Footwear,98.99,41.27,154,110,263,Guangzhou Source Co,25,2026-10-05,Active
+1022,Sport Running Shoes,Size 40,FTW-1022-01,Footwear,58.99,38.01,26,15,50,Istanbul Textile Group,18,2026-12-05,Active
+1022,Sport Running Shoes,Size 42,FTW-1022-02,Footwear,58.99,38.01,50,26,87,Istanbul Textile Group,18,2026-11-25,Active
+1023,Everyday Boots,Size 40,FTW-1023-01,Footwear,57.99,30.33,21,5,7,Istanbul Textile Group,18,2026-10-24,Active
+1023,Everyday Boots,Size 42,FTW-1023-02,Footwear,57.99,30.33,45,8,28,Istanbul Textile Group,18,2026-08-23,Active
+1024,Sport Boots,Size 40,FTW-1024-01,Footwear,35.99,22.31,109,5,2,Istanbul Textile Group,18,2026-10-22,Active
+1024,Sport Boots,Size 42,FTW-1024-02,Footwear,35.99,22.31,60,5,3,Istanbul Textile Group,18,2026-11-13,Archived
+1025,Urban Backpack,Default,BAG-1025-01,Bags & Accessories,41.99,22.0,40,25,216,Lagos Prime Supplies,7,2026-11-18,Active
+1026,Signature Backpack,Black,BAG-1026-01,Bags & Accessories,58.99,25.67,0,26,219,Lagos Prime Supplies,7,2026-11-21,Active
+1026,Signature Backpack,Brown,BAG-1026-02,Bags & Accessories,58.99,25.67,2,15,131,Lagos Prime Supplies,7,2026-08-18,Active
+1027,Urban Tote Bag,Black,BAG-1027-01,Bags & Accessories,56.99,23.27,15,5,15,Lagos Prime Supplies,7,2026-08-17,Active
+1027,Urban Tote Bag,Brown,BAG-1027-02,Bags & Accessories,56.99,23.27,29,5,14,Lagos Prime Supplies,7,2026-12-03,Active
+1028,Signature Tote Bag,Black,BAG-1028-01,Bags & Accessories,51.99,32.51,53,22,62,Shenzhen Direct Trading,21,2026-10-30,Active
+1028,Signature Tote Bag,Brown,BAG-1028-02,Bags & Accessories,51.99,32.51,43,34,96,Shenzhen Direct Trading,21,2026-09-05,Active
+1029,Urban Wallet,Default,BAG-1029-01,Bags & Accessories,74.99,36.37,31,32,91,Shenzhen Direct Trading,21,2026-09-09,Active
+1030,Signature Wallet,Black,BAG-1030-01,Bags & Accessories,30.99,13.37,19,5,8,Dubai Global Imports,14,2026-09-10,Active
+1030,Signature Wallet,Brown,BAG-1030-02,Bags & Accessories,30.99,13.37,29,5,17,Dubai Global Imports,14,2026-10-17,Active
+1031,Urban Belt,Black,BAG-1031-01,Bags & Accessories,14.99,8.99,36,20,86,Dubai Global Imports,14,2026-11-01,Active
+1031,Urban Belt,Brown,BAG-1031-02,Bags & Accessories,14.99,8.99,30,23,98,Dubai Global Imports,14,2026-10-08,Active
+1032,Signature Belt,Black,BAG-1032-01,Bags & Accessories,25.99,12.49,79,29,84,Shenzhen Direct Trading,21,2026-11-23,Active
+1032,Signature Belt,Brown,BAG-1032-02,Bags & Accessories,25.99,12.49,9,13,38,Shenzhen Direct Trading,21,2026-11-29,Active
+1033,Urban Sunglasses,Default,BAG-1033-01,Bags & Accessories,57.99,22.66,20,9,38,Dubai Global Imports,14,2026-10-29,Active
+1034,Signature Sunglasses,Black,BAG-1034-01,Bags & Accessories,34.99,21.48,26,13,54,Dubai Global Imports,14,2026-12-03,Active
+1034,Signature Sunglasses,Brown,BAG-1034-02,Bags & Accessories,34.99,21.48,13,16,70,Dubai Global Imports,14,2026-09-04,Active
+1035,Urban Crossbody Bag,Black,BAG-1035-01,Bags & Accessories,11.99,5.09,52,24,69,Shenzhen Direct Trading,21,2026-11-12,Active
+1035,Urban Crossbody Bag,Brown,BAG-1035-02,Bags & Accessories,11.99,5.09,52,20,58,Shenzhen Direct Trading,21,2026-09-05,Active
+1036,Signature Crossbody Bag,Black,BAG-1036-01,Bags & Accessories,63.99,37.33,50,20,56,Shenzhen Direct Trading,21,2026-09-14,Active
+1036,Signature Crossbody Bag,Brown,BAG-1036-02,Bags & Accessories,63.99,37.33,60,24,70,Shenzhen Direct Trading,21,2026-08-25,Active
+1037,Modern Throw Pillow,Default,HOM-1037-01,Home Decor,77.99,29.68,59,25,108,Dubai Global Imports,14,2026-10-23,Active
+1038,Rustic Throw Pillow,Small,HOM-1038-01,Home Decor,15.99,8.7,27,10,114,Kano Home Traders,5,2026-08-17,Active
+1038,Rustic Throw Pillow,Large,HOM-1038-02,Home Decor,15.99,8.7,13,5,59,Kano Home Traders,5,2026-11-05,Active
+1039,Modern Wall Clock,Small,HOM-1039-01,Home Decor,76.99,48.19,28,19,81,Dubai Global Imports,14,2026-08-25,Active
+1039,Modern Wall Clock,Large,HOM-1039-02,Home Decor,76.99,48.19,48,18,77,Dubai Global Imports,14,2026-09-22,Active
+1040,Rustic Wall Clock,Small,HOM-1040-01,Home Decor,82.99,37.42,17,13,54,Dubai Global Imports,14,2026-10-27,Active
+1040,Rustic Wall Clock,Large,HOM-1040-02,Home Decor,82.99,37.42,23,16,70,Dubai Global Imports,14,2026-11-29,Active
+1041,Modern Table Lamp,Default,HOM-1041-01,Home Decor,34.99,16.51,12,16,93,Accra Wholesale Hub,10,2026-11-28,Active
+1042,Rustic Table Lamp,Small,HOM-1042-01,Home Decor,40.99,19.32,17,9,111,Kano Home Traders,5,2026-10-16,Active
+1042,Rustic Table Lamp,Large,HOM-1042-02,Home Decor,40.99,19.32,8,6,69,Kano Home Traders,5,2026-11-10,Active
+1043,Modern Candle Set,Small,HOM-1043-01,Home Decor,21.99,8.97,7,5,63,Kano Home Traders,5,2026-09-08,Active
+1043,Modern Candle Set,Large,HOM-1043-02,Home Decor,21.99,8.97,8,5,65,Kano Home Traders,5,2026-11-17,Active
+1044,Rustic Candle Set,Small,HOM-1044-01,Home Decor,41.99,23.62,5,5,36,Kano Home Traders,5,2026-09-19,Active
+1044,Rustic Candle Set,Large,HOM-1044-02,Home Decor,41.99,23.62,10,5,43,Kano Home Traders,5,2026-10-14,Active
+1045,Modern Photo Frame,Default,HOM-1045-01,Home Decor,45.99,29.42,25,11,48,Dubai Global Imports,14,2026-09-20,Active
+1046,Rustic Photo Frame,Small,HOM-1046-01,Home Decor,84.99,33.62,18,8,46,Accra Wholesale Hub,10,2026-09-23,Active
+1046,Rustic Photo Frame,Large,HOM-1046-02,Home Decor,84.99,33.62,33,20,117,Accra Wholesale Hub,10,2026-08-21,Active
+1047,Modern Area Rug,Small,HOM-1047-01,Home Decor,73.99,35.42,13,8,49,Accra Wholesale Hub,10,2026-09-16,Active
+1047,Modern Area Rug,Large,HOM-1047-02,Home Decor,73.99,35.42,11,9,56,Accra Wholesale Hub,10,2026-12-09,Active
+1048,Rustic Area Rug,Small,HOM-1048-01,Home Decor,53.99,30.06,29,10,42,Dubai Global Imports,14,2026-08-21,Active
+1048,Rustic Area Rug,Large,HOM-1048-02,Home Decor,53.99,30.06,33,12,51,Dubai Global Imports,14,2026-08-30,Active
+1049,Classic Mug Set,Default,KIT-1049-01,Kitchen & Dining,45.99,25.22,23,5,24,Kano Home Traders,5,2026-08-26,Active
+1050,Deluxe Mug Set,Standard,KIT-1050-01,Kitchen & Dining,14.99,5.51,239,5,3,Accra Wholesale Hub,10,2026-11-05,Active
+1050,Deluxe Mug Set,Large,KIT-1050-02,Kitchen & Dining,14.99,5.51,70,5,2,Accra Wholesale Hub,10,2026-09-06,Active
+1051,Classic Cutting Board,Standard,KIT-1051-01,Kitchen & Dining,26.99,11.47,28,11,129,Kano Home Traders,5,2026-08-26,Active
+1051,Classic Cutting Board,Large,KIT-1051-02,Kitchen & Dining,26.99,11.47,26,9,106,Kano Home Traders,5,2026-10-14,Active
+1052,Deluxe Cutting Board,Standard,KIT-1052-01,Kitchen & Dining,64.99,26.28,117,76,216,Shenzhen Direct Trading,21,2026-11-26,Active
+1052,Deluxe Cutting Board,Large,KIT-1052-02,Kitchen & Dining,64.99,26.28,99,51,147,Shenzhen Direct Trading,21,2026-12-05,Active
+1053,Classic Knife Set,Default,KIT-1053-01,Kitchen & Dining,34.99,15.55,44,15,91,Accra Wholesale Hub,10,2026-10-11,Active
+1054,Deluxe Knife Set,Standard,KIT-1054-01,Kitchen & Dining,31.99,13.0,19,5,26,Accra Wholesale Hub,10,2026-11-03,Active
+1054,Deluxe Knife Set,Large,KIT-1054-02,Kitchen & Dining,31.99,13.0,22,5,10,Accra Wholesale Hub,10,2026-09-10,Active
+1055,Classic Water Bottle,Standard,KIT-1055-01,Kitchen & Dining,15.99,8.24,18,16,45,Shenzhen Direct Trading,21,2026-09-18,Active
+1055,Classic Water Bottle,Large,KIT-1055-02,Kitchen & Dining,15.99,8.24,57,34,98,Shenzhen Direct Trading,21,2026-10-17,Active
+1056,Deluxe Water Bottle,Standard,KIT-1056-01,Kitchen & Dining,58.99,37.99,24,8,92,Kano Home Traders,5,2026-10-05,Active
+1056,Deluxe Water Bottle,Large,KIT-1056-02,Kitchen & Dining,58.99,37.99,15,5,40,Kano Home Traders,5,2026-10-06,Active
+1057,Classic Lunch Box,Default,KIT-1057-01,Kitchen & Dining,22.99,8.06,174,5,3,Shenzhen Direct Trading,21,2026-10-26,Active
+1058,Deluxe Lunch Box,Standard,KIT-1058-01,Kitchen & Dining,26.99,15.62,16,13,78,Accra Wholesale Hub,10,2026-08-22,Active
+1058,Deluxe Lunch Box,Large,KIT-1058-02,Kitchen & Dining,26.99,15.62,16,7,43,Accra Wholesale Hub,10,2026-10-21,Active
+1059,Classic Spice Rack,Standard,KIT-1059-01,Kitchen & Dining,68.99,40.55,0,55,158,Shenzhen Direct Trading,21,2026-08-20,Active
+1059,Classic Spice Rack,Large,KIT-1059-02,Kitchen & Dining,68.99,40.55,117,65,187,Shenzhen Direct Trading,21,2026-11-20,Active
+1060,Deluxe Spice Rack,Standard,KIT-1060-01,Kitchen & Dining,10.99,6.42,27,5,29,Accra Wholesale Hub,10,2026-10-30,Active
+1060,Deluxe Spice Rack,Large,KIT-1060-02,Kitchen & Dining,10.99,6.42,24,5,5,Accra Wholesale Hub,10,2026-11-10,Active
+1061,Natural Face Serum,Default,BTY-1061-01,Beauty & Skincare,34.99,16.8,8,10,105,Ibadan Fresh Goods,6,2026-10-29,Active
+1062,Advanced Face Serum,50ml,BTY-1062-01,Beauty & Skincare,36.99,16.2,14,6,51,Lagos Prime Supplies,7,2026-08-30,Active
+1062,Advanced Face Serum,100ml,BTY-1062-02,Beauty & Skincare,36.99,16.2,16,7,58,Lagos Prime Supplies,7,2026-09-21,Active
+1063,Natural Body Lotion,50ml,BTY-1063-01,Beauty & Skincare,32.99,16.47,9,14,62,Dubai Global Imports,14,2026-08-16,Active
+1063,Natural Body Lotion,100ml,BTY-1063-02,Beauty & Skincare,32.99,16.47,37,14,61,Dubai Global Imports,14,2026-10-26,Active
+1064,Advanced Body Lotion,50ml,BTY-1064-01,Beauty & Skincare,44.99,19.78,36,13,111,Lagos Prime Supplies,7,2026-10-09,Active
+1064,Advanced Body Lotion,100ml,BTY-1064-02,Beauty & Skincare,44.99,19.78,13,7,61,Lagos Prime Supplies,7,2026-09-11,Active
+1065,Natural Lip Balm,Default,BTY-1065-01,Beauty & Skincare,17.99,11.57,16,19,80,Dubai Global Imports,14,2026-09-23,Active
+1066,Advanced Lip Balm,50ml,BTY-1066-01,Beauty & Skincare,34.99,20.99,43,22,186,Lagos Prime Supplies,7,2026-08-24,Active
+1066,Advanced Lip Balm,100ml,BTY-1066-02,Beauty & Skincare,34.99,20.99,18,17,143,Lagos Prime Supplies,7,2026-10-24,Active
+1067,Natural Hair Oil,50ml,BTY-1067-01,Beauty & Skincare,34.99,13.19,23,9,75,Lagos Prime Supplies,7,2026-08-19,Active
+1067,Natural Hair Oil,100ml,BTY-1067-02,Beauty & Skincare,34.99,13.19,17,13,115,Lagos Prime Supplies,7,2026-08-26,Active
+1068,Advanced Hair Oil,50ml,BTY-1068-01,Beauty & Skincare,42.99,27.52,42,21,176,Lagos Prime Supplies,7,2026-09-14,Active
+1068,Advanced Hair Oil,100ml,BTY-1068-02,Beauty & Skincare,42.99,27.52,37,29,246,Lagos Prime Supplies,7,2026-11-24,Active
+1069,Natural Face Mask,Default,BTY-1069-01,Beauty & Skincare,23.99,13.24,28,21,91,Dubai Global Imports,14,2026-10-10,Active
+1070,Advanced Face Mask,50ml,BTY-1070-01,Beauty & Skincare,6.99,4.3,29,50,213,Dubai Global Imports,14,2026-09-17,Active
+1070,Advanced Face Mask,100ml,BTY-1070-02,Beauty & Skincare,6.99,4.3,0,61,263,Dubai Global Imports,14,2026-11-27,Active
+1071,Natural Sunscreen,50ml,BTY-1071-01,Beauty & Skincare,14.99,7.66,10,9,79,Lagos Prime Supplies,7,2026-08-18,Active
+1071,Natural Sunscreen,100ml,BTY-1071-02,Beauty & Skincare,14.99,7.66,7,5,45,Lagos Prime Supplies,7,2026-12-05,Active
+1072,Advanced Sunscreen,50ml,BTY-1072-01,Beauty & Skincare,32.99,13.7,27,10,82,Lagos Prime Supplies,7,2026-10-25,Active
+1072,Advanced Sunscreen,100ml,BTY-1072-02,Beauty & Skincare,32.99,13.7,35,12,100,Lagos Prime Supplies,7,2026-08-26,Active
+1073,Premium Vitamin C,Default,HLT-1073-01,Health & Wellness,30.99,17.01,16,6,49,Lagos Prime Supplies,7,2026-09-28,Active
+1074,Daily Vitamin C,Standard,HLT-1074-01,Health & Wellness,17.99,10.78,0,19,161,Lagos Prime Supplies,7,2026-11-04,Active
+1074,Daily Vitamin C,Large,HLT-1074-02,Health & Wellness,17.99,10.78,0,20,175,Lagos Prime Supplies,7,2026-12-08,Active
+1075,Premium Herbal Tea,Standard,HLT-1075-01,Health & Wellness,25.99,15.24,14,5,30,Lagos Prime Supplies,7,2026-10-17,Active
+1075,Premium Herbal Tea,Large,HLT-1075-02,Health & Wellness,25.99,15.24,16,6,48,Lagos Prime Supplies,7,2026-10-24,Active
+1076,Daily Herbal Tea,Standard,HLT-1076-01,Health & Wellness,33.99,13.01,15,5,26,Lagos Prime Supplies,7,2026-12-02,Active
+1076,Daily Herbal Tea,Large,HLT-1076-02,Health & Wellness,33.99,13.01,29,5,18,Lagos Prime Supplies,7,2026-11-30,Active
+1077,Premium Protein Powder,Default,HLT-1077-01,Health & Wellness,54.99,24.56,200,5,4,Ibadan Fresh Goods,6,2026-10-22,Active
+1078,Daily Protein Powder,Standard,HLT-1078-01,Health & Wellness,59.99,30.54,226,5,0,Accra Wholesale Hub,10,2026-09-30,Active
+1078,Daily Protein Powder,Large,HLT-1078-02,Health & Wellness,59.99,30.54,176,5,0,Accra Wholesale Hub,10,2026-09-07,Active
+1079,Premium Yoga Mat,Standard,HLT-1079-01,Health & Wellness,11.99,5.73,17,5,8,Lagos Prime Supplies,7,2026-11-28,Active
+1079,Premium Yoga Mat,Large,HLT-1079-02,Health & Wellness,11.99,5.73,16,5,32,Lagos Prime Supplies,7,2026-09-25,Active
+1080,Daily Yoga Mat,Standard,HLT-1080-01,Health & Wellness,57.99,30.07,31,12,99,Lagos Prime Supplies,7,2026-12-03,Active
+1080,Daily Yoga Mat,Large,HLT-1080-02,Health & Wellness,57.99,30.07,12,9,76,Lagos Prime Supplies,7,2026-11-20,Active
+1081,Premium Massage Roller,Default,HLT-1081-01,Health & Wellness,41.99,17.52,22,5,18,Ibadan Fresh Goods,6,2026-08-28,Active
+1082,Daily Massage Roller,Standard,HLT-1082-01,Health & Wellness,29.99,15.54,13,7,62,Lagos Prime Supplies,7,2026-10-27,Active
+1082,Daily Massage Roller,Large,HLT-1082-02,Health & Wellness,29.99,15.54,9,5,35,Lagos Prime Supplies,7,2026-12-01,Active
+1083,Premium Sleep Mask,Standard,HLT-1083-01,Health & Wellness,14.99,8.09,25,5,11,Ibadan Fresh Goods,6,2026-11-19,Active
+1083,Premium Sleep Mask,Large,HLT-1083-02,Health & Wellness,14.99,8.09,17,5,32,Ibadan Fresh Goods,6,2026-08-18,Active
+1084,Daily Sleep Mask,Standard,HLT-1084-01,Health & Wellness,9.99,3.97,10,5,47,Lagos Prime Supplies,7,2026-09-23,Active
+1084,Daily Sleep Mask,Large,HLT-1084-02,Health & Wellness,9.99,3.97,10,11,96,Lagos Prime Supplies,7,2026-10-26,Active
+1085,Basic Phone Case,Default,ELC-1085-01,Electronics Accessories,32.99,14.35,0,101,243,Guangzhou Source Co,25,2026-11-13,Active
+1086,Pro Phone Case,Black,ELC-1086-01,Electronics Accessories,24.99,10.33,170,5,0,Shenzhen Direct Trading,21,2026-10-22,Archived
+1086,Pro Phone Case,White,ELC-1086-02,Electronics Accessories,24.99,10.33,150,5,4,Shenzhen Direct Trading,21,2026-08-21,Archived
+1087,Basic USB-C Cable,Black,ELC-1087-01,Electronics Accessories,52.99,25.48,52,10,24,Guangzhou Source Co,25,2026-09-19,Active
+1087,Basic USB-C Cable,White,ELC-1087-02,Electronics Accessories,52.99,25.48,25,5,7,Guangzhou Source Co,25,2026-11-18,Active
+1088,Pro USB-C Cable,Black,ELC-1088-01,Electronics Accessories,56.99,30.51,76,36,87,Guangzhou Source Co,25,2026-10-03,Active
+1088,Pro USB-C Cable,White,ELC-1088-02,Electronics Accessories,56.99,30.51,42,31,75,Guangzhou Source Co,25,2026-11-30,Active
+1089,Basic Power Bank,Default,ELC-1089-01,Electronics Accessories,37.99,14.6,97,5,0,Shenzhen Direct Trading,21,2026-11-17,Archived
+1090,Pro Power Bank,Black,ELC-1090-01,Electronics Accessories,43.99,25.43,83,38,108,Shenzhen Direct Trading,21,2026-09-13,Active
+1090,Pro Power Bank,White,ELC-1090-02,Electronics Accessories,43.99,25.43,43,22,62,Shenzhen Direct Trading,21,2026-09-20,Active
+1091,Basic Earbuds,Black,ELC-1091-01,Electronics Accessories,24.99,10.81,16,5,7,Shenzhen Direct Trading,21,2026-12-02,Active
+1091,Basic Earbuds,White,ELC-1091-02,Electronics Accessories,24.99,10.81,27,5,8,Shenzhen Direct Trading,21,2026-10-11,Active
+1092,Pro Earbuds,Black,ELC-1092-01,Electronics Accessories,42.99,27.35,39,8,24,Shenzhen Direct Trading,21,2026-10-06,Active
+1092,Pro Earbuds,White,ELC-1092-02,Electronics Accessories,42.99,27.35,34,8,22,Shenzhen Direct Trading,21,2026-09-09,Active
+1093,Basic Screen Protector,Default,ELC-1093-01,Electronics Accessories,9.99,5.43,26,7,20,Shenzhen Direct Trading,21,2026-10-24,Active
+1094,Pro Screen Protector,Black,ELC-1094-01,Electronics Accessories,28.99,12.61,30,9,21,Guangzhou Source Co,25,2026-09-29,Active
+1094,Pro Screen Protector,White,ELC-1094-02,Electronics Accessories,28.99,12.61,31,7,16,Guangzhou Source Co,25,2026-11-29,Active
+1095,Basic Wall Charger,Black,ELC-1095-01,Electronics Accessories,42.99,16.87,36,38,92,Guangzhou Source Co,25,2026-10-31,Active
+1095,Basic Wall Charger,White,ELC-1095-02,Electronics Accessories,42.99,16.87,72,27,64,Guangzhou Source Co,25,2026-10-05,Active
+1096,Pro Wall Charger,Black,ELC-1096-01,Electronics Accessories,28.99,13.3,24,24,68,Shenzhen Direct Trading,21,2026-11-20,Active
+1096,Pro Wall Charger,White,ELC-1096-02,Electronics Accessories,28.99,13.3,23,28,79,Shenzhen Direct Trading,21,2026-09-16,Active
+1097,Starter Resistance Bands,Default,FIT-1097-01,Fitness,35.99,20.87,20,5,12,Shenzhen Direct Trading,21,2026-09-08,Active
+1098,Pro Resistance Bands,Light,FIT-1098-01,Fitness,43.99,20.82,19,8,100,Kano Home Traders,5,2026-11-10,Active
+1098,Pro Resistance Bands,Heavy,FIT-1098-02,Fitness,43.99,20.82,7,6,75,Kano Home Traders,5,2026-10-23,Active
+1099,Starter Dumbbell Set,Light,FIT-1099-01,Fitness,63.99,33.35,37,17,71,Dubai Global Imports,14,2026-11-19,Active
+1099,Starter Dumbbell Set,Heavy,FIT-1099-02,Fitness,63.99,33.35,36,13,54,Dubai Global Imports,14,2026-10-23,Active
+1100,Pro Dumbbell Set,Light,FIT-1100-01,Fitness,52.99,20.18,11,5,64,Kano Home Traders,5,2026-11-21,Active
+1100,Pro Dumbbell Set,Heavy,FIT-1100-02,Fitness,52.99,20.18,3,5,53,Kano Home Traders,5,2026-10-17,Active
+1101,Starter Jump Rope,Default,FIT-1101-01,Fitness,11.99,6.0,38,13,36,Shenzhen Direct Trading,21,2026-11-27,Active
+1102,Pro Jump Rope,Light,FIT-1102-01,Fitness,76.99,41.96,22,6,16,Shenzhen Direct Trading,21,2026-09-03,Active
+1102,Pro Jump Rope,Heavy,FIT-1102-02,Fitness,76.99,41.96,30,10,29,Shenzhen Direct Trading,21,2026-11-07,Active
+1103,Starter Gym Gloves,Light,FIT-1103-01,Fitness,25.99,10.26,91,5,1,Kano Home Traders,5,2026-10-17,Archived
+1103,Starter Gym Gloves,Heavy,FIT-1103-02,Fitness,25.99,10.26,64,5,3,Kano Home Traders,5,2026-09-27,Active
+1104,Pro Gym Gloves,Light,FIT-1104-01,Fitness,27.99,11.0,0,27,115,Dubai Global Imports,14,2026-10-03,Active
+1104,Pro Gym Gloves,Heavy,FIT-1104-02,Fitness,27.99,11.0,0,49,212,Dubai Global Imports,14,2026-10-21,Active
+1105,Starter Foam Roller,Default,FIT-1105-01,Fitness,79.99,29.04,14,15,63,Dubai Global Imports,14,2026-10-26,Active
+1106,Pro Foam Roller,Light,FIT-1106-01,Fitness,27.99,15.31,53,18,52,Shenzhen Direct Trading,21,2026-11-17,Active
+1106,Pro Foam Roller,Heavy,FIT-1106-02,Fitness,27.99,15.31,33,37,107,Shenzhen Direct Trading,21,2026-09-09,Active
+1107,Starter Shaker Bottle,Light,FIT-1107-01,Fitness,71.99,35.08,19,37,158,Dubai Global Imports,14,2026-08-27,Active
+1107,Starter Shaker Bottle,Heavy,FIT-1107-02,Fitness,71.99,35.08,24,66,285,Dubai Global Imports,14,2026-08-21,Active
+1108,Pro Shaker Bottle,Light,FIT-1108-01,Fitness,71.99,43.9,32,13,57,Dubai Global Imports,14,2026-10-14,Active
+1108,Pro Shaker Bottle,Heavy,FIT-1108-02,Fitness,71.99,43.9,36,19,83,Dubai Global Imports,14,2026-08-29,Active
+1109,Classic Notebook,Default,STA-1109-01,Stationery & Gifts,22.99,13.57,106,5,4,Ibadan Fresh Goods,6,2026-10-29,Active
+1110,Deluxe Notebook,A5,STA-1110-01,Stationery & Gifts,7.99,3.58,29,5,21,Accra Wholesale Hub,10,2026-10-26,Active
+1110,Deluxe Notebook,A4,STA-1110-02,Stationery & Gifts,7.99,3.58,28,5,30,Accra Wholesale Hub,10,2026-11-04,Active
+1111,Classic Gift Box,A5,STA-1111-01,Stationery & Gifts,26.99,15.86,0,13,155,Kano Home Traders,5,2026-11-21,Active
+1111,Classic Gift Box,A4,STA-1111-02,Stationery & Gifts,26.99,15.86,11,17,207,Kano Home Traders,5,2026-09-28,Active
+1112,Deluxe Gift Box,A5,STA-1112-01,Stationery & Gifts,4.99,1.98,195,5,0,Accra Wholesale Hub,10,2026-10-30,Active
+1112,Deluxe Gift Box,A4,STA-1112-02,Stationery & Gifts,4.99,1.98,187,5,0,Accra Wholesale Hub,10,2026-09-29,Active
+1113,Classic Desk Organizer,Default,STA-1113-01,Stationery & Gifts,7.99,4.65,0,25,252,Ibadan Fresh Goods,6,2026-11-22,Active
+1114,Deluxe Desk Organizer,A5,STA-1114-01,Stationery & Gifts,34.99,16.99,14,5,49,Ibadan Fresh Goods,6,2026-12-01,Active
+1114,Deluxe Desk Organizer,A4,STA-1114-02,Stationery & Gifts,34.99,16.99,30,12,118,Ibadan Fresh Goods,6,2026-09-10,Active
+1115,Classic Pen Set,A5,STA-1115-01,Stationery & Gifts,36.99,20.02,15,12,70,Accra Wholesale Hub,10,2026-08-30,Active
+1115,Classic Pen Set,A4,STA-1115-02,Stationery & Gifts,36.99,20.02,18,7,39,Accra Wholesale Hub,10,2026-08-29,Active
+1116,Deluxe Pen Set,A5,STA-1116-01,Stationery & Gifts,38.99,15.16,16,6,74,Kano Home Traders,5,2026-10-18,Active
+1116,Deluxe Pen Set,A4,STA-1116-02,Stationery & Gifts,38.99,15.16,13,5,49,Kano Home Traders,5,2026-10-04,Active
+1117,Classic Planner,Default,STA-1117-01,Stationery & Gifts,15.99,9.81,16,5,22,Ibadan Fresh Goods,6,2026-08-25,Active
+1118,Deluxe Planner,A5,STA-1118-01,Stationery & Gifts,7.99,3.16,0,13,151,Kano Home Traders,5,2026-11-07,Active
+1118,Deluxe Planner,A4,STA-1118-02,Stationery & Gifts,7.99,3.16,20,15,178,Kano Home Traders,5,2026-09-26,Active
+1119,Classic Greeting Card Pack,A5,STA-1119-01,Stationery & Gifts,9.99,5.47,23,17,171,Ibadan Fresh Goods,6,2026-10-17,Active
+1119,Classic Greeting Card Pack,A4,STA-1119-02,Stationery & Gifts,9.99,5.47,0,12,116,Ibadan Fresh Goods,6,2026-08-28,Active
+1120,Deluxe Greeting Card Pack,A5,STA-1120-01,Stationery & Gifts,32.99,15.57,29,5,10,Accra Wholesale Hub,10,2026-11-13,Active
+1120,Deluxe Greeting Card Pack,A4,STA-1120-02,Stationery & Gifts,32.99,15.57,26,5,17,Accra Wholesale Hub,10,2026-10-19,Active
